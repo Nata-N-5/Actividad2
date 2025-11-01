@@ -16,7 +16,7 @@ async function GettAllCapitals(collection, document, operator, type) {
         console.log(doc.id, "=>", doc.data());
     })
 }
-//await GettAllCapitals("order", "status", "==", true);
+await GettAllCapitals("order", "status", "==", true);
 
 //AND
 async function AndQuery(collection, document, operator, type, document2, operator2, type2) {
@@ -37,7 +37,7 @@ async function AndQuery(collection, document, operator, type, document2, operato
 
 
 }
-//await AndQuery("staff", "active", "==", true, "position", "==", "Bartender");
+await AndQuery("staff", "active", "==", true, "position", "==", "Bartender");
 
 //Or
 async function OrQuery(collection, document, operator, type, document2, operator2, type2) {
@@ -60,7 +60,7 @@ async function OrQuery(collection, document, operator, type, document2, operator
 
 }
 
-//await OrQuery("staff", "position", "==", "Mesero", "position", "==", "Bartender");
+await OrQuery("staff", "position", "==", "Mesero", "position", "==", "Bartender");
 
 //Order By and Limit
 async function OrderByAndLimit(collection, document) {
